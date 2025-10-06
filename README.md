@@ -1,4 +1,5 @@
 # HW1: Simple Linear Regression and Interactive Visualization
+https://aiothw1-8zptkv9jfp5hntnbqtj9fg.streamlit.app/
 
 This project is the first assignment (HW1) for an AIoT course. It explores simple linear regression using Python and common data science libraries. The project includes a basic script to generate a linear regression model and an interactive web application built with Streamlit to visualize the effects of different parameters on the model.
 
